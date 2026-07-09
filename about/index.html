@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Rebel Makers</title>
+<meta name="description" content="Rebel Makers is a network of peer-to-peer making clubs open to anyone with an interest in technology – regardless of age, ability or background.">
+<link rel="icon" href="../assets/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="/" class="logo">
+      <img src="../assets/images/logo.png" alt="Rebel Makers" width="148" height="89" style="height:56px;width:auto;">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about/" class="current">About</a>
+      <a href="/clubs/">Clubs</a>
+      <a href="/faqs/">FAQs</a>
+      <a href="/run-your-own/">Run your own</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-header">
+    <h1>About Rebel Makers</h1>
+    <h2>Rebel Makers is a network of peer-to-peer making clubs open to anyone with an interest in technology &ndash; regardless of age, ability or background.</h2>
+  </div>
+
+  <section class="content-page">
+    <div class="wrap">
+      <p>We are confronting a skills gap by encouraging and enabling people to explore the digital world through skill sharing and collaboration.</p>
+      <p>Our Clubs welcome people of all ages and skill levels into an open, informal learning space to share and experiment with digital; enabling everyone to grow in experience and confidence while building a strong, diverse community.</p>
+      <p>Rebel Makers Clubs meet at least once a month to give you the chance to exchange skills and share knowledge. Every Club gives you the opportunity to work on your own project, form a team to bring your idea to life, or simply experiment with cool tech alongside awesome, like-minded people.</p>
+      <p>Perhaps most importantly, Rebel Makers belongs to the Rebels! We believe in running democratically, creating a community in which everyone has autonomy and a chance to shape the future of their Club. You will always be asked for ideas and feedback to ensure Rebel Makers is a true reflection of our community.</p>
+
+      <h1>What do we mean by a Rebel?</h1>
+      <p>A &ldquo;Rebel&rdquo; is the name we give to every person attending a Rebel Makers programme. We don&rsquo;t make distinctions based on age, ability or traditional roles such as mentor or participant. We do this to ensure our Clubs are democratic, collaborative spaces.</p>
+      <p>All Rebels are created equal, but some have more responsibility than others&hellip;</p>
+      <p>Every Club has at least one Rebel who assumes the role of &ldquo;Club Leader&rdquo;. The Club Leader is the main point of contact, and the person responsible for the organising and safe running of the Club. This includes the distribution and enforcement of all safeguarding procedures to ensure a safe Club for everyone.</p>
+
+      <h1>Our Ethos</h1>
+      <p>In creating Rebel Makers, Rebel Labs have made a commitment to providing a fun, free and safe environment for everyone to explore technology, in the hope that this will lead to positive experiences and opportunities for all.</p>
+      <p>Rebel Makers is committed to:</p>
+      <ul>
+        <li>empowering people of all ages to learn and try new things</li>
+        <li>enabling people of all ages to share their skills to help others learn</li>
+        <li>building networks that will lead to new friendships and opportunities</li>
+      </ul>
+      <p>It is vital that this community remain open to everyone. Our total belief in age, skills and experience agnostic Clubs has already begun to foster a diverse community that has implications far beyond digital skills; growing the tolerance, understanding and confidence of Rebels.</p>
+      <p>In our commitment to &ldquo;playing, learning and building for everyone&rdquo;, we have found that segmenting by age or skill level is not necessary to create a strong peer network where everyone is enabled to realise and explore their ambitions.</p>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="wrap">
+      <h2>Contact Us</h2>
+      <p><strong>Rebel Labs</strong></p>
+      <p>Unit 16, 57 Frederick St<br>Birmingham, B1 3HS</p>
+      <p>+44 7894 516 609</p>
+      <p><a href="mailto:julia@comutiny.co.uk">julia@comutiny.co.uk</a></p>
+      <div class="socials">
+        <a href="http://www.facebook.com/rebellabs" target="_blank" rel="noopener">Facebook</a>
+        <a href="http://www.twitter.com/_rebellabs" target="_blank" rel="noopener">Twitter</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">Powered by <a href="http://labs.comutiny.co.uk/" target="_blank" rel="noopener">Rebel Labs</a></div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-toggle');
+  var nav = document.querySelector('.site-header nav');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+}());
+</script>
+
+</body>
+</html>
